@@ -715,8 +715,8 @@
         "zh-CN": "云音乐"
       },
       "description": {
-        "default": "A netease cloud music player inside AiCode: search, rankings, playlists, albums, favorites, downloads with local playback, comments, full-screen lyrics with glow effects, six themes, and an in-app Dynamic Island that needs no system overlay permission. QR login, playback position memory and auto-resume included.",
-        "zh-CN": "在 AiCode 内听网易云音乐：搜索、榜单、歌单、专辑、收藏、下载与本地播放、评论、全屏发光歌词、六套主题，以及顶部居中的胶囊灵动岛（可调位置大小透明度，支持显示在其他应用上层，无权限自动回退应用内）。支持扫码登录与播放位置记忆。"
+        "default": "A netease cloud music player inside AiCode: search, rankings, playlists, albums, favorites, downloads with local playback, comments, full-screen lyrics with glow effects, six themes, and a draggable in-app floating lyric bar. QR login and playback position memory included.",
+        "zh-CN": "在 AiCode 内听网易云音乐：搜索、榜单、歌单、专辑、收藏、下载与本地播放、评论、全屏发光歌词、六套主题，以及可拖动的应用内悬浮歌词条。支持扫码登录与播放位置记忆。"
       },
       "author": "losting886",
       "repository": "https://github.com/losting886/cloud-music",
@@ -726,7 +726,7 @@
         "ui",
         "tool"
       ],
-      "version": "1.5.1"
+      "version": "1.6.0"
     }
   ]
 }
